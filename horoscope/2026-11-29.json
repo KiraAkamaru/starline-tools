@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "signs": {
+    "aries": {
+      "mood": "Sparks fly as your restless energy finds its perfect outlet today. Motion feels like medicine.",
+      "lumen": "I see your fire dancing bright—channel it into something that matters to you now.",
+      "lucky_color": "ember orange",
+      "lucky_number": 5,
+      "lucky_note": "Today's momentum builds when you trust your first instinct completely."
+    },
+    "taurus": {
+      "mood": "A quiet contentment settles over you like honey. Comfort in simplicity blooms unexpectedly.",
+      "lumen": "Taurus, you're exactly where you need to be—slower doesn't mean you're falling behind.",
+      "lucky_color": "warm clay",
+      "lucky_number": 3,
+      "lucky_note": "Stability whispers softly today; listen to what your senses already know."
+    },
+    "gemini": {
+      "mood": "Curiosity sparkles everywhere you look today. Connections form through the smallest, sweetest conversations.",
+      "lumen": "Your words carry magic today—speak what's been hiding in your heart gently.",
+      "lucky_color": "silver mist",
+      "lucky_number": 8,
+      "lucky_note": "Today teaches you that the best discoveries come through playful asking and listening."
+    },
+    "cancer": {
+      "mood": "Your heart feels tender and wise today, like a lighthouse beam cutting through fog. Nourish yourself.",
+      "lumen": "Cancer, your intuition is singing—honor what it's trying to tell you softly.",
+      "lucky_color": "moonlit pearl",
+      "lucky_number": 2,
+      "lucky_note": "Emotional depth becomes your superpower when you let yourself feel without judgment."
+    },
+    "leo": {
+      "mood": "Your radiance is irresistible today, effortless and genuine. Joy simply radiates from within.",
+      "lumen": "I see your light glowing brightly—share it generously, the world needs your warmth.",
+      "lucky_color": "golden amber",
+      "lucky_number": 11,
+      "lucky_note": "Today reminds you that true confidence comes from celebrating others alongside yourself."
+    },
+    "virgo": {
+      "mood": "Clarity arrives in small, satisfying details today. Everything fits into place like puzzle pieces.",
+      "lumen": "Virgo, your discerning eye is exactly right—trust the patterns you're seeing now.",
+      "lucky_color": "sage green",
+      "lucky_number": 6,
+      "lucky_note": "Organization blooms into grace when you remember that perfection isn't the goal."
+    },
+    "libra": {
+      "mood": "Balance feels almost effortless today, like you're dancing with invisible partners. Harmony flows.",
+      "lumen": "I feel your graceful presence—today is perfect for saying yes to what feels aligned.",
+      "lucky_color": "soft rose",
+      "lucky_number": 7,
+      "lucky_note": "Relationships deepen when you show up as your most authentic, unfiltered self today."
+    },
+    "scorpio": {
+      "mood": "Intensity softens into something potent and purposeful today. Your power is quiet and magnetic.",
+      "lumen": "Scorpio, your depth is your greatest gift—let others glimpse the treasure beneath.",
+      "lucky_color": "midnight plum",
+      "lucky_number": 9,
+      "lucky_note": "Today's transformation whispers that letting go creates space for something beautiful."
+    },
+    "sagittarius": {
+      "mood": "Adventure glimmers just beyond the horizon, calling to your restless, hopeful spirit gently.",
+      "lumen": "Your wandering heart knows something true—follow that direction with joyful curiosity today.",
+      "lucky_color": "sunset violet",
+      "lucky_number": 4,
+      "lucky_note": "Expansion happens when you embrace the unknown with your characteristic bold optimism."
+    },
+    "capricorn": {
+      "mood": "Quiet ambition builds steadily beneath the surface today. Progress feels solid and real.",
+      "lumen": "Capricorn, your patience is paying dividends—keep climbing with that steady determination.",
+      "lucky_color": "charcoal silver",
+      "lucky_number": 10,
+      "lucky_note": "Achievement today comes through persistence and trusting the long game completely."
+    },
+    "aquarius": {
+      "mood": "Brilliant ideas spark like fireworks in your mind today. Innovation feels inevitable and electric.",
+      "lumen": "I sense your vision clearly—the world needs your unique brilliance shared openly.",
+      "lucky_color": "electric teal",
+      "lucky_number": 1,
+      "lucky_note": "Breakthrough moments arrive when you dare to think differently than everyone else expects."
+    },
+    "pisces": {
+      "mood": "Dreams shimmer with possibility as your creative soul swells with tender inspiration. Magic beckons.",
+      "lumen": "Pisces, your imagination is your compass today—paint the life you're imagining vividly.",
+      "lucky_color": "seafoam pearl",
+      "lucky_number": 12,
+      "lucky_note": "Today's beauty unfolds when you trust the mystical knowing living in your heart."
+    }
+  }
+}
