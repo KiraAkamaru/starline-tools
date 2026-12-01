@@ -1,89 +1,89 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "signs": {
     "aries": {
-      "mood": "Your spark ignites something quiet today. A small flame of clarity dances through afternoon shadows.",
-      "lumen": "I feel your restless heart settling into gentle momentum, brave one.",
-      "lucky_color": "ember rust",
+      "mood": "Your spark ignites early today, restless and eager. Adventure whispers from every corner.",
+      "lumen": "I see your fire dancing bright—channel it into something that matters to you now.",
+      "lucky_color": "ember red",
       "lucky_number": 5,
-      "lucky_note": "Move slowly today and you'll discover what rushing always misses."
+      "lucky_note": "Your momentum builds toward something meaningful by sunset."
     },
     "taurus": {
-      "mood": "Comfort wraps around you like a favorite blanket warming from within. Stability hums softly in your bones.",
-      "lumen": "Taurus, your grounded wisdom is needed—trust what your body already knows.",
-      "lucky_color": "honey stone",
+      "mood": "A quiet comfort settles around you like warm wool. Stillness suits you today.",
+      "lumen": "Taurus, slow down and savor—the best rewards come to those who pause.",
+      "lucky_color": "honey brown",
       "lucky_number": 8,
-      "lucky_note": "Real treasure grows from patience planted in honest ground today."
+      "lucky_note": "Grounding yourself brings unexpected peace and clarity today."
     },
     "gemini": {
-      "mood": "Words shimmer with new possibility. Conversations become doorways you didn't notice yesterday.",
-      "lumen": "I see your curiosity blooming—speak gently and listen even deeper.",
+      "mood": "Your mind sparkles with curious connections and playful ideas. Conversations flow easily today.",
+      "lumen": "I feel your lightness—share what excites you; others are ready to listen.",
       "lucky_color": "silver mint",
       "lucky_number": 3,
-      "lucky_note": "The right words arrive when you pause between thoughts and listen."
+      "lucky_note": "Words you speak today plant seeds that grow beyond today."
     },
     "cancer": {
-      "mood": "Home calls to you in whispers. Your heart finds comfort in what nourishes your innermost self.",
-      "lumen": "Cancer, return to what holds you—your sanctuary needs your presence today.",
-      "lucky_color": "moonlit pearl",
+      "mood": "Home and heart call softly today. Tender feelings wrap around you like safe arms.",
+      "lumen": "Cancer, your intuition whispers truths—trust what your heart already knows.",
+      "lucky_color": "soft moonstone",
       "lucky_number": 2,
-      "lucky_note": "Care for yourself as tenderly as you care for those you love."
+      "lucky_note": "Nurturing yourself first opens doors to nurturing others today."
     },
     "leo": {
-      "mood": "Golden light pools around your quiet moments. Joy doesn't roar today—it glows warm and steady.",
-      "lumen": "Let yourself shine without needing an audience, radiant one.",
-      "lucky_color": "soft amber",
-      "lucky_number": 9,
-      "lucky_note": "Your inner light is brightest when you celebrate in solitude today."
+      "mood": "Your inner light radiates warmly outward. This is your moment to shine and inspire.",
+      "lumen": "I see you glowing—let your authentic joy be the gift you give today.",
+      "lucky_color": "golden apricot",
+      "lucky_number": 1,
+      "lucky_note": "Your presence alone brightens everything around you today."
     },
     "virgo": {
-      "mood": "Details arrange themselves into beautiful order. Your mind finds peace in purposeful small things.",
-      "lumen": "I admire how you tend to what matters—keep those hands and heart busy.",
+      "mood": "Details dance into place with satisfying clarity. Your precision pays off beautifully.",
+      "lumen": "Virgo, your careful attention transforms small moments into something extraordinary.",
       "lucky_color": "sage green",
       "lucky_number": 6,
-      "lucky_note": "Perfection lives in the loving attention you give small tasks."
+      "lucky_note": "What you organize today creates harmony that lasts beyond now."
     },
     "libra": {
-      "mood": "Balance blooms in unexpected places. You find harmony in the spaces between people and moments.",
-      "lumen": "Libra, your gift for seeing all sides brings peace—share it freely.",
-      "lucky_color": "rose ivory",
+      "mood": "Balance feels natural, beautiful, almost effortless. Harmony surrounds you like a gentle breeze.",
+      "lumen": "I sense your grace today—let it guide you toward what truly matters.",
+      "lucky_color": "rose quartz",
       "lucky_number": 7,
-      "lucky_note": "True harmony emerges when you stop choosing and start accepting both."
+      "lucky_note": "Your choices today create ripples of beauty in unexpected places."
     },
     "scorpio": {
-      "mood": "Depth calls you inward with magnetic whispers. Secrets of self-knowledge simmer just beneath the surface.",
-      "lumen": "I honor your fierce privacy—today's shadows hold your greatest truths.",
-      "lucky_color": "obsidian plum",
-      "lucky_number": 4,
-      "lucky_note": "What you discover alone today transforms everything you thought you knew."
+      "mood": "Depth calls to you, mysteries beckon. Something powerful stirs beneath the surface today.",
+      "lumen": "Scorpio, your intensity transforms today—channel it toward what you truly desire.",
+      "lucky_color": "midnight plum",
+      "lucky_number": 9,
+      "lucky_note": "What you uncover today reveals a path forward you've long sought."
     },
     "sagittarius": {
-      "mood": "Horizons shimmer with gentle invitation. Adventure whispers softly—no rushing needed to reach tomorrow.",
-      "lumen": "Sagittarius, your restless spirit finds joy in the journey itself.",
-      "lucky_color": "sunset gold",
+      "mood": "Freedom and possibility expand before you like an open sky. Your spirit soars.",
+      "lumen": "I feel your wanderlust alive—even small adventures lead to big discoveries today.",
+      "lucky_color": "sunset orange",
       "lucky_number": 11,
-      "lucky_note": "Sometimes the greatest adventure is staying present right where you are."
+      "lucky_note": "Your enthusiasm today inspires others to believe in their own journeys."
     },
     "capricorn": {
-      "mood": "Quiet achievement settles into your bones. Progress feels real because you built it step by step.",
-      "lumen": "I see your steady climb—celebrate how far your discipline has carried you.",
+      "mood": "Ambition builds steadily, foundations strengthen. Progress feels real and within reach today.",
+      "lumen": "Capricorn, your steady vision manifests—trust the climb you're on.",
       "lucky_color": "charcoal silver",
-      "lucky_number": 10,
-      "lucky_note": "Success tastes sweetest when earned through patient, honest effort."
+      "lucky_number": 4,
+      "lucky_note": "Every step you take today moves you closer to what matters."
     },
     "aquarius": {
-      "mood": "Vision expands into beautiful possibility. Your ideas drift like clouds reforming into something revolutionary.",
-      "lumen": "Aquarius, your unique mind is a gift—trust its unconventional wisdom today.",
-      "lucky_color": "electric lavender",
-      "lucky_number": 1,
-      "lucky_note": "The future arrives when you dare to imagine what others cannot."
+      "mood": "Innovation sparks in unexpected places. Your unique perspective shines brightly today.",
+      "lumen": "I celebrate your brilliant difference—let your vision breathe into reality today.",
+      "lucky_color": "electric periwinkle",
+      "lucky_number": 10,
+      "lucky_note": "Your ideas today plant seeds that transform futures you haven't imagined."
     },
     "pisces": {
-      "mood": "Dreams float gently to the surface of consciousness. Intuition flows like water seeking its true form.",
-      "lumen": "I feel your boundless compassion—let it guide you toward what nourishes your soul.",
-      "lucky_color": "pearl blue",
+      "mood": "Dreams and reality blend beautifully. Imagination flows like gentle water all around you.",
+      "lumen": "Pisces, your compassion is your superpower—let it guide you gently today.",
+      "lucky_color": "seafoam pearl",
       "lucky_number": 12,
-      "lucky_note": "Magic lives in your ability to feel deeply and love widely."
+      "lucky_note": "What you feel today is wisdom speaking—listen with your whole heart."
     }
   }
 }
