@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "signs": {
+    "aries": {
+      "mood": "Your spark reignites with fresh purpose. Today feels like the first match striking in velvet darkness.",
+      "lumen": "I sense your hunger for new beginnings, brave Aries. Let curiosity guide your hands today.",
+      "lucky_color": "ember red",
+      "lucky_number": 3,
+      "lucky_note": "Your courage blooms brightest when shared with someone unexpected."
+    },
+    "taurus": {
+      "mood": "Gentle grounding energy settles around you like winter snow. There's comfort in stillness today.",
+      "lumen": "Taurus, I feel your roots deepening. Small, steady actions hold more power than you know.",
+      "lucky_color": "stone sage",
+      "lucky_number": 8,
+      "lucky_note": "The universe rewards your patience with quiet, tangible progress."
+    },
+    "gemini": {
+      "mood": "Curiosity tingles at your fingertips. Conversations sparkle with unexpected wisdom today.",
+      "lumen": "I'm drawn to your playful energy, Gemini. Listen as much as you speak today.",
+      "lucky_color": "quicksilver blue",
+      "lucky_number": 5,
+      "lucky_note": "Connection deepens when you ask the questions no one else dares."
+    },
+    "cancer": {
+      "mood": "Your heart feels unusually open, soft as moonlight on water. Tenderness is your superpower.",
+      "lumen": "Cancer, I'm wrapping you in warmth. Trust what your intuition whispers about tomorrow.",
+      "lucky_color": "pearl silver",
+      "lucky_number": 2,
+      "lucky_note": "Home is not a place today, but a feeling you carry within."
+    },
+    "leo": {
+      "mood": "Golden confidence radiates from your core. You're magnetic without trying too hard today.",
+      "lumen": "Leo, your light needs no permission to shine. Let others bask in your warmth.",
+      "lucky_color": "lion gold",
+      "lucky_number": 11,
+      "lucky_note": "Generosity returns to you multiplied, in ways you won't expect."
+    },
+    "virgo": {
+      "mood": "Your mind feels sharp and clear as morning frost. Details reveal hidden patterns.",
+      "lumen": "I admire your precision, Virgo. Today, your careful eye catches what matters most.",
+      "lucky_color": "sage ivory",
+      "lucky_number": 4,
+      "lucky_note": "Perfectionism steps aside; progress embraces you instead."
+    },
+    "libra": {
+      "mood": "Beauty speaks to you in subtle ways today. Harmony feels possible, finally.",
+      "lumen": "Libra, I see your desire for balance blooming. Trust your instinct about who belongs.",
+      "lucky_color": "rose quartz",
+      "lucky_number": 7,
+      "lucky_note": "Your gift for seeing both sides creates bridges others couldn't imagine."
+    },
+    "scorpio": {
+      "mood": "Mysterious depths call to you. Something shifts beneath the surface, powerful and private.",
+      "lumen": "Scorpio, your intensity transforms today. Vulnerability is not weakness; it's your greatest strength.",
+      "lucky_color": "midnight plum",
+      "lucky_number": 9,
+      "lucky_note": "Secrets you keep safe for yourself become your most precious truths."
+    },
+    "sagittarius": {
+      "mood": "Wanderlust hums in your bones. Adventure whispers from every corner you haven't explored.",
+      "lumen": "I feel your hunger for meaning, Sagittarius. Today, permission comes from within.",
+      "lucky_color": "sunset amber",
+      "lucky_number": 6,
+      "lucky_note": "The journey matters more than the destination; savor each unexpected turn."
+    },
+    "capricorn": {
+      "mood": "Quiet ambition settles like fresh snow. Your long view yields surprising clarity today.",
+      "lumen": "Capricorn, I honor your steady climb. One small step today echoes through time.",
+      "lucky_color": "charcoal bronze",
+      "lucky_number": 10,
+      "lucky_note": "Success tastes sweeter when built on foundations of integrity."
+    },
+    "aquarius": {
+      "mood": "Electric thoughts crackle through your consciousness. Your visions feel startlingly possible today.",
+      "lumen": "Aquarius, your dreams don't scare me. Share your wild ideas; the world needs them.",
+      "lucky_color": "electric violet",
+      "lucky_number": 1,
+      "lucky_note": "Innovation begins when you stop asking permission and start asking better questions."
+    },
+    "pisces": {
+      "mood": "Dreamy wonder floats through your day like watercolor dissolving into silk.",
+      "lumen": "Pisces, I'm swimming with you in possibility. Your imagination is a gift, not escape.",
+      "lucky_color": "seafoam blush",
+      "lucky_number": 12,
+      "lucky_note": "Your sensitivity sees the truth others miss; honor that sacred gift today."
+    }
+  }
+}
